@@ -5,17 +5,24 @@ up: "[[WIKI-INDEX]]"
 
 # llm-wiki-tutor-template
 
-Welcome to the project wiki. This is an LLM-maintained knowledge base that grows as the project evolves.
+Knowledge base for the **course-aware AI tutor** template — design decisions, patterns, and lineage. This template is itself derived from `crcresearch/llm-wiki-memory-template`; the worked example that drove its design is `chrissweet/microelectronics-tutor-demo`.
+
+## What's here
+
+- [Course Tutor Pattern](Course-Tutor-Pattern) — the six load-bearing rules and what they buy
+- [Three Layer Architecture](Three-Layer-Architecture) — llm-wiki base / generic tutor infra / course content split
+- [Auto-Discovery](Auto-Discovery) — wiki location, URL, and concept page list discovered at runtime; no per-course config
+- [OSC 8 Hyperlinks](OSC-8-Hyperlinks) — page names render as inline hyperlinks in tutor prose, same in real use and in recordings
+- [Mistake Planting](Mistake-Planting) — the two-agent capture pattern where the student persona reads the wiki to plant plausible mistakes
+- [Capture Pipeline](Capture-Pipeline) — capture / replay / VHS-render stages, dialog file format
+- [Source — Microelectronics Demo](Source-Microelectronics-Demo) — the worked example this template generalized from
 
 ## Navigation
 
 - **[Index](index_llm-wiki-tutor-template)** — Full catalog of all wiki pages
 - **[Log](log_llm-wiki-tutor-template)** — Chronological record of wiki updates
+- **[SCHEMA](SCHEMA_llm-wiki-tutor-template)** — Wiki conventions
 
-## Getting Started
+## How to use this template
 
-Ask your LLM to ingest key project documents:
-
-> "Read the README and any key docs, then build out the wiki with concept pages, entity pages, and cross-references."
-
-See [SCHEMA](SCHEMA_llm-wiki-tutor-template) for wiki conventions and maintenance workflows.
+After clicking *Use this template* and cloning your new repo, see the top-level `README.md` for the full quick-start. The wiki here is for *understanding the template's design* — for understanding *the course you are tutoring*, build that course's own wiki under `wiki/<your-repo>.wiki/`.
