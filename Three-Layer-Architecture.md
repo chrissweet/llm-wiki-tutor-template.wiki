@@ -44,4 +44,4 @@ Everything else flows from the wiki at run time.
 - **Two templates, applied sequentially.** Rejected: friction for course authors, drift risk.
 - **Fork-and-add (this approach).** Adopted. Manual rebase from upstream `llm-wiki-memory-template` when it changes is tractable; one-click "Use this template" matches GitHub UX.
 
-See also: [Course Tutor Pattern](Course-Tutor-Pattern), [Auto-Discovery](Auto-Discovery), [Capture Pipeline](Capture-Pipeline), [Source — Microelectronics Demo](Source-Microelectronics-Demo).
+See also: [Course Tutor Pattern](Course-Tutor-Pattern), [Auto-Discovery](Auto-Discovery), [Capture Pipeline](Capture-Pipeline), [Source — Microelectronics Demo](Source-Microelectronics-Demo). The full base/variant/derived-project governance discussion is canonical in the base template's wiki: [Governance](https://github.com/crcresearch/llm-wiki-memory-template/wiki/Governance).

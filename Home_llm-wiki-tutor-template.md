@@ -15,8 +15,9 @@ Knowledge base for the **course-aware AI tutor** template — design decisions, 
 - [OSC 8 Hyperlinks](OSC-8-Hyperlinks) — page names render as inline hyperlinks in tutor prose, same in real use and in recordings
 - [Mistake Planting](Mistake-Planting) — the two-agent capture pattern where the student persona reads the wiki to plant plausible mistakes
 - [Capture Pipeline](Capture-Pipeline) — capture / replay / VHS-render stages, dialog file format
-- [Governance](Governance) — where features belong (base / variant / per-project), when to fork a new variant, rebase discipline
 - [Source — Microelectronics Demo](Source-Microelectronics-Demo) — the worked example this template generalized from
+
+The full governance discussion for the base / variant / derived-project relationship lives in the base template's wiki: [Governance](https://github.com/crcresearch/llm-wiki-memory-template/wiki/Governance). This template is one variant of the wiki-llm-memory base.
 
 ## Navigation
 
