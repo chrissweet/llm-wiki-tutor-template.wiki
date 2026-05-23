@@ -15,6 +15,7 @@ Knowledge base for the **course-aware AI tutor** template — design decisions, 
 - [OSC 8 Hyperlinks](OSC-8-Hyperlinks) — page names render as inline hyperlinks in tutor prose, same in real use and in recordings
 - [Mistake Planting](Mistake-Planting) — the two-agent capture pattern where the student persona reads the wiki to plant plausible mistakes
 - [Capture Pipeline](Capture-Pipeline) — capture / replay / VHS-render stages, dialog file format
+- [Governance](Governance) — where features belong (base / variant / per-project), when to fork a new variant, rebase discipline
 - [Source — Microelectronics Demo](Source-Microelectronics-Demo) — the worked example this template generalized from
 
 ## Navigation

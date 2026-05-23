@@ -20,6 +20,7 @@ Catalog of all wiki pages, organized by category. This wiki documents the *templ
 - [Auto-Discovery](Auto-Discovery) — Wiki location, URL, and concept page list derived from git structure and wiki content at runtime
 - [OSC 8 Hyperlinks](OSC-8-Hyperlinks) — Inline-hyperlinked page names in tutor prose, with ANSI underline for visual distinction even where OSC 8 isn't styled
 - [Mistake Planting](Mistake-Planting) — Pedagogical pattern for the two-agent capture: student persona reads the wiki's troubleshooting content and plants one plausible mistake
+- [Governance](Governance) — Where new features belong (base template / variant / per-project), when to fork a new variant vs add a feature flag, rebase discipline, drift detection
 
 ## Entities
 
