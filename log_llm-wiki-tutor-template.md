@@ -22,3 +22,9 @@ Chronological record of wiki activity.
 - Mistake-Planting records the two-agent capture pattern where the student persona reads the wiki's troubleshooting content and plants one plausible mistake — the pedagogical insight that gave the demo its standout teaching moments
 - Capture-Pipeline catalogs the capture / replay / VHS-render stages and the play-dialog.sh dialog directive format
 - Source-Microelectronics-Demo points at the worked example with its iterative dead-ends documented for future reference
+
+## [2026-05-23] ingest | Governance for proliferating variants
+- by: Chris Sweet via claude-code
+- Filed [Governance](Governance) synthesis page in response to the wiki-llm pattern spreading beyond the initial course-tutor use case (SIMBA grant authoring with Word handlers, codebase onboarding via Caleb's suggestion, multiple SCALE courses post-symposium)
+- Documents the layer rule for placing new features (base / variant / per-project), criteria for forking a new variant vs adding a feature flag, rebase discipline for keeping variants in sync with the base, the trigger for graduating a feature from variant to base, and ownership / drift-detection practices
+- Open questions section flags three not-yet-decided items (variant discovery, versioning, cross-variant features) worth resolving as the variant population grows
