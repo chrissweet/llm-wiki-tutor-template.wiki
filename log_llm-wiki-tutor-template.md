@@ -28,3 +28,11 @@ Chronological record of wiki activity.
 - Filed [Governance](Governance) synthesis page in response to the wiki-llm pattern spreading beyond the initial course-tutor use case (SIMBA grant authoring with Word handlers, codebase onboarding via Caleb's suggestion, multiple SCALE courses post-symposium)
 - Documents the layer rule for placing new features (base / variant / per-project), criteria for forking a new variant vs adding a feature flag, rebase discipline for keeping variants in sync with the base, the trigger for graduating a feature from variant to base, and ownership / drift-detection practices
 - Open questions section flags three not-yet-decided items (variant discovery, versioning, cross-variant features) worth resolving as the variant population grows
+
+## [2026-05-23] update | Move Governance to base wiki, leave cross-reference
+- by: Chris Sweet via claude-code
+- The Governance page filed earlier today belonged in the base template's wiki (crcresearch/llm-wiki-memory-template/wiki/), not in this variant's wiki — governance is a meta-pattern coordinating multiple variants and the base wiki is the right home for coordinator content
+- Deleted Governance.md from this wiki (canonical version now lives at https://github.com/crcresearch/llm-wiki-memory-template/wiki/Governance)
+- Replaced the Home and Index entries with a one-line pointer to the base wiki's Governance so cross-references still resolve
+- Added the same pointer to Three-Layer-Architecture's "See also" since that is the closest topical page
+- This is itself a clean illustration of the variant-to-base graduation rule Governance describes: content useful to base-level readers moved upstream
